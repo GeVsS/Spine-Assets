@@ -1,0 +1,205 @@
+01.webp
+size:1688,652
+filter:Linear,Linear
+scale:0.5
+blank
+bounds:1413,2,1,1
+char1/char1_Hip
+bounds:1561,559,119,91
+char1/char1_L earing
+bounds:1632,183,24,33
+char1/char1_L eye
+bounds:338,286,7,17
+char1/char1_L hand
+bounds:1279,580,70,280
+rotate:90
+char1/char1_L pesh
+bounds:637,307,208,343
+char1/char1_L_eyebraw
+bounds:816,275,30,29
+rotate:90
+char1/char1_R earing
+bounds:1035,208,39,57
+char1/char1_R earingG
+bounds:1469,34,39,57
+rotate:90
+char1/char1_R pesh
+bounds:847,442,122,356
+rotate:90
+char1/char1_R_eyebraw
+bounds:1376,141,57,25
+rotate:90
+char1/char1_chest
+bounds:348,150,157,153
+char1/char1_chestG
+bounds:507,150,157,153
+char1/char1_finger 3
+bounds:1296,420,20,33
+rotate:90
+char1/char1_head
+bounds:348,14,134,153
+rotate:90
+char1/char1_head back
+bounds:2,2,258,171
+rotate:90
+char1/char1_head backG
+bounds:175,2,258,171
+rotate:90
+char1/char1_headG
+bounds:503,14,134,153
+rotate:90
+char1/char1_hipshor
+bounds:1332,468,105,110
+char1/char1_hipshorkax
+bounds:816,196,69,217
+rotate:90
+char1/char1_l eyeball
+bounds:1376,114,25,25
+char1/char1_l eyeballG
+bounds:1528,34,38,39
+char1/char1_mouth
+bounds:1413,5,54,23
+char1/char1_mouthG
+bounds:1469,9,54,23
+char1/char1_pesh back
+bounds:338,305,297,345
+char1/char1_r eye
+bounds:1555,559,4,19
+char1/char1_r eyeball
+bounds:1413,30,54,43
+char1/char1_r eyeballG
+bounds:1632,218,54,43
+rotate:90
+char1/char1_r finger 2
+bounds:1216,2,16,27
+rotate:90
+char1/char1_r hand
+bounds:933,97,101,97
+offsets:2,0,103,97
+char1/char1_r uparm
+bounds:1205,442,36,122
+char1/char1_shadow
+bounds:847,566,430,84
+offsets:14,5,461,91
+char1/char1_tail
+bounds:847,267,149,227
+rotate:90
+char1/char1_tail ok
+bounds:847,418,22,447
+rotate:90
+char1/char1_torso
+bounds:666,153,148,152
+char1/char1_yubka
+bounds:2,262,334,388
+fire/fire_0
+bounds:933,13,82,105
+offsets:25,10,125,125
+rotate:90
+fire/fire_1
+bounds:1329,4,82,104
+offsets:25,11,125,125
+fire/fire_10
+bounds:658,2,84,107
+offsets:20,10,125,125
+fire/fire_11
+bounds:1193,202,84,108
+offsets:20,10,125,125
+rotate:90
+fire/fire_12
+bounds:1417,181,84,108
+offsets:20,10,125,125
+rotate:90
+fire/fire_13
+bounds:1599,274,85,109
+offsets:20,10,125,125
+fire/fire_14
+bounds:1151,114,86,109
+offsets:19,10,125,125
+rotate:90
+fire/fire_15
+bounds:1040,2,86,110
+offsets:19,10,125,125
+fire/fire_16
+bounds:1128,2,86,110
+offsets:19,10,125,125
+fire/fire_17
+bounds:1417,267,87,111
+offsets:18,10,125,125
+fire/fire_18
+bounds:1216,20,88,111
+offsets:18,10,125,125
+rotate:90
+fire/fire_19
+bounds:1303,200,87,112
+offsets:18,10,125,125
+rotate:90
+fire/fire_2
+bounds:1506,279,91,104
+offsets:16,11,125,125
+fire/fire_20
+bounds:1262,110,88,112
+offsets:17,10,125,125
+rotate:90
+fire/fire_21
+bounds:1302,289,89,113
+offsets:17,10,125,125
+rotate:90
+fire/fire_22
+bounds:1036,114,88,113
+offsets:17,10,125,125
+rotate:90
+fire/fire_23
+bounds:1439,489,89,114
+offsets:17,10,125,125
+rotate:90
+fire/fire_24
+bounds:1439,401,86,114
+offsets:20,10,125,125
+rotate:90
+fire/fire_25
+bounds:1243,442,87,115
+offsets:19,10,125,125
+fire/fire_26
+bounds:1555,470,87,115
+offsets:19,10,125,125
+rotate:90
+fire/fire_27
+bounds:816,111,83,115
+offsets:24,10,125,125
+rotate:90
+fire/fire_28
+bounds:1555,385,83,115
+offsets:24,10,125,125
+rotate:90
+fire/fire_29
+bounds:1076,204,82,115
+offsets:25,10,125,125
+rotate:90
+fire/fire_3
+bounds:829,18,91,102
+offsets:16,11,125,125
+rotate:90
+fire/fire_4
+bounds:1527,181,91,103
+offsets:16,11,125,125
+rotate:90
+fire/fire_5
+bounds:1413,75,91,104
+offsets:16,11,125,125
+fire/fire_6
+bounds:1506,75,91,104
+offsets:16,11,125,125
+fire/fire_7
+bounds:1332,380,86,105
+offsets:21,11,125,125
+rotate:90
+fire/fire_8
+bounds:1599,74,86,105
+offsets:21,11,125,125
+fire/fire_9
+bounds:744,2,83,107
+offsets:20,10,125,125
+refs/Bastet
+bounds:1076,288,128,224
+offsets:21,14,180,270
+rotate:90

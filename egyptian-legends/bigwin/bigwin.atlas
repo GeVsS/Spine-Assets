@@ -1,0 +1,230 @@
+bigwin.webp
+size:2036,2020
+filter:Linear,Linear
+scale:0.5
+Anubis_L_hand
+bounds:1883,147,52,64
+rotate:90
+Anubis_L_lowarm
+bounds:1513,33,100,55
+offsets:5,30,105,85
+rotate:90
+Anubis_L_scarf
+bounds:608,994,50,177
+rotate:90
+Anubis_L_uparm
+bounds:1440,319,71,123
+offsets:0,13,71,136
+Anubis_R_hand
+bounds:1930,527,100,173
+offsets:1,107,101,280
+Anubis_R_scarf
+bounds:1203,29,100,186
+rotate:90
+Anubis_chin
+bounds:464,10,34,105
+offsets:1,0,35,105
+Anubis_head
+bounds:201,25,90,261
+offsets:1,0,91,261
+rotate:90
+Anubis_headS
+bounds:1590,1571,417,447
+offsets:0,109,417,556
+Anubis_neck and shoulders
+bounds:1610,344,259,181
+Anubis_stick
+bounds:1961,788,73,288
+offsets:12,414,85,702
+Anubis_torso
+bounds:2,2,197,113
+offsets:0,75,197,188
+BW_background light
+bounds:1611,527,317,173
+offsets:4,2,325,177
+BW_big win
+bounds:991,131,378,158
+offsets:4,18,390,184
+BW_big winG
+bounds:1445,580,387,164
+offsets:54,39,496,235
+rotate:90
+BW_element
+bounds:1498,210,83,107
+offsets:43,40,168,156
+BW_element copy
+bounds:1740,116,46,62
+offsets:23,5,92,86
+rotate:90
+BW_layer shadow
+bounds:2,619,604,425
+offsets:9,6,623,431
+BW_layer shadowG
+bounds:966,1553,622,465
+offsets:84,42,790,547
+BW_papyrus
+bounds:500,489,128,95
+offsets:8,9,155,119
+rotate:90
+BW_papyrus2
+bounds:500,2,213,153
+offsets:29,23,260,195
+BW_stone
+bounds:608,964,27,28
+BW_stone 2
+bounds:2012,167,22,32
+BW_stone 3
+bounds:1804,116,32,46
+BW_stone 4
+bounds:1570,34,92,76
+offsets:0,0,92,77
+BW_stone copy 2
+bounds:1883,44,53,46
+BW_stone2
+bounds:1664,27,83,83
+EW_EW_epic win text
+bounds:1120,443,318,158
+offsets:30,6,390,167
+EW_EW_epic win textG
+bounds:1611,702,344,183
+offsets:90,25,536,229
+EW_background light
+bounds:1611,887,348,189
+EW_character light
+bounds:2,1046,818,447
+offsets:13,2,844,458
+EW_element_0001
+bounds:1440,444,134,168
+offsets:72,23,279,258
+rotate:90
+EW_round gem_0001
+bounds:1498,135,73,73
+EW_sparkling lights
+bounds:822,964,617,300
+offsets:0,1,618,302
+EW_stone_0002
+bounds:1830,41,73,51
+offsets:5,9,83,68
+rotate:90
+GW_Vector Smart Object
+bounds:966,1266,740,285
+offsets:14,1,768,296
+GW_background red light
+bounds:715,17,252,138
+offsets:4,2,260,142
+GW_fire
+bounds:1708,1239,330,322
+offsets:1,2,332,326
+rotate:90
+GW_glorious win text
+bounds:500,157,489,138
+offsets:15,12,525,150
+GW_glorious win textG
+bounds:500,297,530,186
+offsets:108,21,750,215
+GW_stone_0001
+bounds:1075,451,32,38
+offsets:3,3,37,43
+rotate:90
+GW_stone_0002
+bounds:1749,35,79,79
+offsets:10,0,97,82
+GW_stone_0003
+bounds:2012,142,23,22
+rotate:90
+GW_symbol_0004
+bounds:1871,406,163,119
+offsets:1,28,198,181
+GW_symbol_0005
+bounds:1513,319,95,123
+offsets:31,27,160,155
+GW_symbol_0006
+bounds:1957,711,62,75
+offsets:5,7,83,83
+GW_symbol_0007
+bounds:1883,92,57,53
+offsets:10,13,88,80
+Isis_L_hand
+bounds:969,39,90,232
+rotate:90
+Isis_R_hand
+bounds:1610,252,90,232
+rotate:90
+Isis_backhair
+bounds:1441,969,163,295
+offsets:0,18,163,313
+Isis_belt
+bounds:1371,134,155,125
+offsets:5,1,161,126
+rotate:90
+Isis_torso
+bounds:1871,201,161,203
+offsets:0,8,161,211
+MW_popup txt
+bounds:1032,291,388,150
+offsets:11,12,414,165
+MW_popup txtG
+bounds:1606,1078,400,159
+offsets:82,37,567,227
+MW_popup_0001
+bounds:2,1495,962,523
+offsets:11,6,984,535
+MW_popup_0002
+bounds:1120,603,359,323
+offsets:1,1,366,329
+rotate:90
+MW_popup_0003
+bounds:2,117,496,500
+offsets:58,67,624,578
+MW_popup_0003G
+bounds:608,485,510,477
+offsets:32,7,579,491
+MW_popup_0004
+bounds:1740,164,90,86
+offsets:36,21,162,138
+MW_popup_0005
+bounds:1949,141,58,61
+offsets:25,17,114,96
+rotate:90
+MW_popup_0006
+bounds:1583,112,155,138
+offsets:32,25,219,173
+MW_popup_0007
+bounds:1391,29,120,103
+offsets:5,3,130,109
+MW_popup_0008
+bounds:822,1266,31,36
+offsets:1,0,32,37
+rotate:90
+MW_popup_0009
+bounds:2008,1207,30,26
+rotate:90
+MW_popup_0010
+bounds:2012,117,23,22
+rotate:90
+MW_popup_0011
+bounds:787,1007,33,37
+MW_popup_0012
+bounds:1032,447,41,36
+offsets:1,1,44,38
+blank
+bounds:1371,131,1,1
+char4 ac_G
+bounds:822,1299,140,194
+offsets:209,234,417,556
+
+bigwin_2.webp
+size:240,424
+filter:Linear,Linear
+scale:0.5
+3rd wing/3rd wing_0
+bounds:2,2,235,417
+offsets:36,323,936,774
+
+bigwin_3.webp
+size:144,288
+filter:Linear,Linear
+scale:0.5
+ch3Head/ch3Head_0
+bounds:2,2,138,284
+offsets:86,14,312,312

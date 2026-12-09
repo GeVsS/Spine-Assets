@@ -1,0 +1,1 @@
+{"skeleton":{"hash":"ryQzV/Bnukg","spine":"4.1.24","images":"./images/","audio":"./../Game Effects/"},"bones":[{"name":"root","scaleX":0.454,"scaleY":0.454},{"name":"all","parent":"root"},{"name":"all2","parent":"root"}],"animations":{"01":{},"02":{},"03":{},"04":{},"05":{}}}

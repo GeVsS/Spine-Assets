@@ -1,0 +1,9 @@
+backshine.webp
+size:220,176
+filter:Linear,Linear
+scale:0.5
+BE_particle
+bounds:176,131,40,40
+shineH2
+bounds:2,2,172,169
+offsets:23,47,225,263

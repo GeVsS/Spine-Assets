@@ -1,0 +1,14 @@
+buy bonus button.webp
+size:1828,464
+filter:Linear,Linear
+blank
+bounds:610,33,1,1
+button4
+bounds:2,2,606,458
+offsets:0,0,607,458
+button5
+bounds:610,36,607,424
+offsets:0,0,607,458
+button6
+bounds:1219,36,607,424
+offsets:0,0,607,458

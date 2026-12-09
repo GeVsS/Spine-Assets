@@ -1,0 +1,134 @@
+progressBar.webp
+size:1992,1052
+filter:Linear,Linear
+scale:0.75
+01
+bounds:1323,50,70,70
+offsets:28,29,126,126
+02
+bounds:1223,61,98,59
+offsets:12,31,126,126
+03
+bounds:1436,572,79,88
+offsets:29,20,126,126
+03 ray
+bounds:812,761,110,731
+offsets:114,0,338,731
+rotate:90
+04
+bounds:1436,662,75,97
+offsets:25,15,126,126
+05
+bounds:1130,60,91,84
+offsets:17,18,126,126
+circleG
+bounds:1064,146,157,157
+offsets:3,4,164,164
+circleN
+bounds:1863,921,126,126
+frameG
+bounds:2,457,808,590
+offsets:166,47,1132,677
+god 5 line/god 5 line_0
+bounds:2,18,280,142
+god 5 line/god 5 line_14
+bounds:2,18,280,142
+god 5 line/god 5 line_1
+bounds:638,175,280,142
+rotate:90
+god 5 line/god 5 line_10
+bounds:284,18,280,142
+god 5 line/god 5 line_11
+bounds:1535,447,280,142
+god 5 line/god 5 line_12
+bounds:1535,303,280,142
+god 5 line/god 5 line_13
+bounds:782,161,280,142
+god 5 line/god 5 line_2
+bounds:1535,159,280,142
+god 5 line/god 5 line_3
+bounds:1834,591,280,142
+rotate:90
+god 5 line/god 5 line_4
+bounds:1817,309,280,142
+rotate:90
+god 5 line/god 5 line_5
+bounds:1223,122,280,142
+god 5 line/god 5 line_6
+bounds:1817,27,280,142
+rotate:90
+god 5 line/god 5 line_7
+bounds:1505,15,280,142
+god 5 line/god 5 line_8
+bounds:566,17,280,142
+god 5 line/god 5 line_9
+bounds:848,2,280,142
+line/line_0
+bounds:782,380,23,75
+offsets:26,0,75,75
+line/line_1
+bounds:1505,189,23,75
+offsets:26,0,75,75
+line/line_10
+bounds:1787,82,23,75
+offsets:26,0,75,75
+line/line_11
+bounds:1863,896,23,75
+offsets:26,0,75,75
+rotate:90
+line/line_12
+bounds:1513,684,23,75
+offsets:26,0,75,75
+line/line_13
+bounds:1130,35,23,75
+offsets:26,0,75,75
+rotate:90
+line/line_14
+bounds:1395,97,23,75
+offsets:26,0,75,75
+rotate:90
+line/line_2
+bounds:1130,10,23,75
+offsets:26,0,75,75
+rotate:90
+line/line_3
+bounds:1395,72,23,75
+offsets:26,0,75,75
+rotate:90
+line/line_4
+bounds:1395,47,23,75
+offsets:26,0,75,75
+rotate:90
+line/line_5
+bounds:1472,45,23,75
+offsets:26,0,75,75
+line/line_6
+bounds:1961,514,23,75
+offsets:26,0,75,75
+line/line_7
+bounds:1961,437,23,75
+offsets:26,0,75,75
+line/line_8
+bounds:1961,360,23,75
+offsets:26,0,75,75
+line/line_9
+bounds:1961,283,23,75
+offsets:26,0,75,75
+lineG
+bounds:1259,266,274,296
+offsets:13,2,300,300
+multiBar
+bounds:812,873,1049,174
+offsets:1,2,1050,180
+multiBar2
+bounds:2,162,634,293
+offsets:0,13,634,336
+multiBarG
+bounds:812,564,622,195
+offsets:27,25,675,240
+multiBarG2
+bounds:812,305,445,257
+offsets:20,0,485,257
+shineH2
+bounds:1545,591,287,280
+offsets:21,57,338,394
